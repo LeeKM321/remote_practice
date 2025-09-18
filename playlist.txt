@@ -1,7 +1,17 @@
      가수명          노래명
 ===============================
+    ---------- old song list ----------
+
     지코             아무노래
     조정석            아로하
     장범준          흔들리는 꽃들 속에서
     아이유            에잇
     아이유            Blueming
+
+    ---------- new song list ----------
+
+    HUNTR/X         Golden
+    BlackPink       뛰어
+    케데헌            Soda Pop
+    에스파            Rich Man
+    올데프            FAMOUS
